@@ -1,0 +1,9 @@
+
+2026-11-25T10:15:01Z INFO  Starting payment-service
+2026-11-25T10:15:01Z INFO  Loading application configuration
+2026-11-25T10:15:02Z INFO  Initializing database connection
+2026-11-25T10:15:02Z ERROR Configuration error: DATABASE_URL environment variable is missing
+2026-11-25T10:15:02Z ERROR Application startup failed
+2026-11-25T10:15:02Z ERROR Unable to initialize database connection
+2026-11-25T10:15:02Z INFO  Shutting down payment-service
+2026-11-25T10:15:02Z ERROR Process exited with status code 1

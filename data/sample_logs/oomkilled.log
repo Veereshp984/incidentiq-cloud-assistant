@@ -1,0 +1,9 @@
+
+2026-11-25T11:20:01Z INFO  Starting product-catalog service
+2026-11-25T11:20:02Z INFO  Loading product catalog
+2026-11-25T11:20:05Z INFO  Processing 150000 product records
+2026-11-25T11:20:10Z WARN  Memory usage increasing rapidly
+2026-11-25T11:20:15Z WARN  Container memory usage: 480Mi
+2026-11-25T11:20:18Z WARN  Container memory limit: 512Mi
+2026-11-25T11:20:20Z ERROR Container terminated due to out-of-memory condition
+2026-11-25T11:20:20Z ERROR Process exited with status code 137

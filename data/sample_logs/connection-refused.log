@@ -1,0 +1,9 @@
+2026-11-25T14:10:01Z INFO  Starting frontend-service
+2026-11-25T14:10:02Z INFO  Connecting to authentication service
+2026-11-25T14:10:02Z INFO  Target host: auth-service
+2026-11-25T14:10:02Z INFO  Target port: 8080
+2026-11-25T14:10:03Z WARN  Authentication service connection attempt failed
+2026-11-25T14:10:03Z ERROR Connection refused: auth-service:8080
+2026-11-25T14:10:03Z WARN  Retrying connection (attempt 2)
+2026-11-25T14:10:05Z ERROR Connection refused: auth-service:8080
+2026-11-25T14:10:05Z ERROR Unable to communicate with authentication service

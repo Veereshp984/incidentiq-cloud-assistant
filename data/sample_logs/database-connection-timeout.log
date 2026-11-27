@@ -1,0 +1,8 @@
+2026-11-25T13:20:01Z INFO  Starting order-service
+2026-11-25T13:20:02Z INFO  Initializing PostgreSQL connection pool
+2026-11-25T13:20:03Z INFO  Connecting to database host: postgres-db
+2026-11-25T13:20:08Z WARN  Database connection attempt timed out
+2026-11-25T13:20:13Z WARN  Retrying database connection (attempt 2)
+2026-11-25T13:20:18Z ERROR Connection timeout while connecting to PostgreSQL
+2026-11-25T13:20:18Z ERROR Unable to establish database connection
+2026-11-25T13:20:18Z ERROR Order service initialization failed
